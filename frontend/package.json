@@ -1,0 +1,46 @@
+{
+  "name": "railway-booking-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Mintix",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "next": "13.4.7",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "ethers": "^5.7.2",
+    "axios": "^1.4.0",
+    "web3modal": "^1.9.12",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^4.10.1",
+    "tailwindcss": "^3.3.3",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  },
+  "devDependencies": {
+    "@types/node": "20.3.1",
+    "@types/react": "18.2.14",
+    "@types/react-dom": "18.2.6",
+    "eslint": "8.43.0",
+    "eslint-config-next": "13.4.7",
+    "typescript": "5.1.3"
+  },
+  "keywords": [
+    "blockchain",
+    "railway",
+    "booking",
+    "queue",
+    "frontend",
+    "react",
+    "nextjs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
